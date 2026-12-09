@@ -48,8 +48,8 @@ jobs:
   notify-start:
     needs:
       - configure
-      - preconditions
-    if: needs.preconditions.outputs.cache-hit != 'true'
+    #  - preconditions
+    #if: needs.preconditions.outputs.cache-hit != 'true'
     runs-on: ubuntu-latest
     outputs:
       slack-message: ${{ steps.slack.outputs.message-id }}
